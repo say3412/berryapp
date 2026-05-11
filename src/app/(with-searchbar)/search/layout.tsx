@@ -1,0 +1,10 @@
+export default function Layout({ children }: { children: React.ReactNode }) {
+  // nalayout
+  return (
+    <div>
+      <header><h1>Header</h1></header>
+      <main>{children}</main>
+      <footer><h2>Footer</h2></footer>
+    </div>
+  );
+}
